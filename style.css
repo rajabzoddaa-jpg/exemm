@@ -428,4 +428,52 @@ h2, h3 {
     margin-left: 630px;
 }
 
+    .box46 {
+      display: flex;
+      justify-content:center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 50px;
+      background-color: #233561;
+      color: white;
+      gap: 130px;
+    }
 
+    .box47 {
+      max-width: 400px;
+    }
+
+    .box47 h2 {
+    color: white;
+      font-size: 34px;
+      font-weight: normal;
+    }
+
+    .box48 {
+      width: 36px;
+      height: 2px;
+      background-color: #e8c84a;
+      margin: 20px 0;
+    }
+
+    .box47 p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #cccccc;
+    }
+
+    .box47 button {
+      margin-top: 20px;
+      padding: 14px 36px;
+      background-color:#e8c84a;
+      border: 2px solid #e8c84a;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .box49 img {
+      width: 400px;
+      max-width: 100%;
+    }
