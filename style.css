@@ -730,3 +730,75 @@
       line-height: 1.6;
       color: #cccccc;
     }
+
+
+
+    h2, h3, a {
+      font-family: Georgia, serif;
+      font-weight: normal;
+    }
+
+    .box71 {
+      padding: 80px 20px;
+      background-color: #f5f8ff;
+      text-align: center;
+    }
+
+    .box72 {
+      width: 36px;
+      height: 2px;
+      margin: 18px auto 40px;
+      background-color: #f5cc5f;
+    }
+
+    .box73 {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .box74 {
+      width: 270px;
+      background-color: white;
+      text-align: left;
+    }
+
+    .box75 {
+      display: block;
+      width: 100%;
+      height: 225px;
+      object-fit: cover;
+    }
+
+    .box76 {
+      padding: 18px;
+    }
+
+    .box76 h3 {
+      margin-bottom: 14px;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .box76 p {
+      margin-bottom: 14px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #999999;
+    }
+
+    .box77 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+    }
+
+    .box77 a {
+      padding-bottom: 4px;
+      font-size: 13px;
+      color: #233561;
+      text-decoration: none;
+      border-bottom: 2px solid #233561;
+    }
