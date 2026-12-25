@@ -802,3 +802,55 @@
       text-decoration: none;
       border-bottom: 2px solid #233561;
     }
+
+    .box78 {
+      padding: 60px 40px;
+    }
+
+    .box79 {
+      padding: 55px 20px 70px;
+      background-color: #f8cb5c;
+      box-shadow: 0 0 10px #cccccc;
+      text-align: center;
+    }
+
+    .box79 h2 {
+      font-family: Georgia, serif;
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    .box80 {
+      width: 30px;
+      height: 2px;
+      margin: 18px auto;
+      background-color: #233561;
+    }
+
+    .box79 p {
+      max-width: 340px;
+      margin: 0 auto 30px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .box81 {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .box81 input {
+        width: 500px;
+        height: 50px;
+      max-width: 100%;
+      padding: 14px 22px;
+    }
+
+    .box81 button {
+        margin-top: 0px;
+      width: 195px;
+    height: 50px;
+      background-color: #233561;
+      color: white;
+    }
